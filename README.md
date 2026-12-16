@@ -19,7 +19,7 @@ Um festival de música e gastronomia em São Luís (MA), nos dias 14 e 15/11/202
 
 ## Planilha do squad
 
-🔗 **[COLAR AQUI O LINK DA PLANILHA](https://docs.google.com/)** (compartilhada como "Qualquer pessoa com o link: Leitor")
+🔗 **[Planilha do squad](https://docs.google.com/spreadsheets/d/1bqG0HTk-NWld2u0SgCAWEmqkh4zLmLiFSG1ECVVR3Gk/edit?usp=sharing)** (compartilhada como "Qualquer pessoa com o link: Leitor")
 
 ## Resultado em uma linha
 
@@ -66,7 +66,6 @@ O notebook encontra a pasta `dados/` sozinho, subindo a partir de onde está. Fu
 | 10. Respostas e Resumo | 3 perguntas, contrato de saída e 3 recomendações |
 | 10.1 Considerações avançadas | Modelo gaussiano do público para estimar a venda esperada, verificação independente |
 | 11. Bônus | Estrelas, autores, gráfico da noite e correlação |
-| 12. Entrega | Conferência dos arquivos e do Resumo |
 
 ## Mapas de calor
 
